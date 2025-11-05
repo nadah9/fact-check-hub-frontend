@@ -1,0 +1,14 @@
+/* 1️⃣ Import de Tailwind CSS */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 2️⃣ Styles globaux supplémentaires (facultatif) */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f9fafb;
+    margin: 0;
+    padding: 0;
+}
+
+/* Vos autres styles personnalisés ici */
